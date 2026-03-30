@@ -602,4 +602,8 @@ Copyright (c) 2026 MiguelTFD
     box-shadow: none !important;
     border-color: var(--borderColor-default);
   }
+  
+  .Box {
+    background-color: #f9f5d7;
+  }
 }
